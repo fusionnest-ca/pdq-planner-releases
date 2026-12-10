@@ -4,9 +4,10 @@ Downloads and updates for the PDQ Planner Mac app. This repository holds release
 
 ## Install
 
-1. Open the [latest release](https://github.com/fusionnest-ca/pdq-planner-releases/releases/latest) and download the `.dmg`.
-2. Open it and drag **PDQ Planner** into Applications.
-3. The first time, right-click the app in Applications and choose **Open**.
+1. Download the app: **https://pdqplanner.com/mac** (or the `.dmg` from the [latest release](https://github.com/fusionnest-ca/pdq-planner-releases/releases/latest)).
+2. Open it and drag **PDQ Planner** into Applications, then open it.
+
+Since 1.6.0 the app is signed by Fusion Nest and notarized by Apple, so it opens with a normal double-click on any Mac (Intel or Apple silicon).
 
 ## Updates
 
